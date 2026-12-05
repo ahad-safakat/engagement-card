@@ -89,7 +89,7 @@ export default function EngagementCard({ revealed, onReveal }) {
           <div className="scratch-date">
             <p className="eyebrow">We're getting engaged on</p>
             <p className="scratch-date-main">{e.dateText}</p>
-            {e.timeText && <p className="muted">{e.timeText}</p>}
+            {e.timeText && <p className="scratch-date-time">{e.timeText}</p>}
           </div>
         </ScratchReveal>
         <p className={`scratch-caption${revealed ? " is-done" : ""}`} aria-live="polite">

@@ -1346,3 +1346,25 @@ p {
     font-size: 1.05rem;
   }
 }
+
+/* Bold, dark time and countdown */
+.scratch-date-time {
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: #3e3936;
+}
+
+.countdown-num {
+  font-weight: 600;
+  color: #3e3936;
+}
+
+.countdown-label {
+  font-weight: 600;
+  color: #5a524e;
+}
+
+.after-reveal > .eyebrow {
+  font-weight: 600;
+  color: #4f4a47;
+}
