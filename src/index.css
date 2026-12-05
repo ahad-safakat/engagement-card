@@ -634,6 +634,14 @@ p {
   border-bottom: 1px solid var(--line);
 }
 
+.blessing-arabic {
+  font-family: var(--f-invoke);
+  font-size: 1.45rem;
+  line-height: 2;
+  color: var(--heading);
+  margin: 0.4rem 0 1rem;
+}
+
 .blessing blockquote {
   margin: 0;
   font-family: var(--f-display);

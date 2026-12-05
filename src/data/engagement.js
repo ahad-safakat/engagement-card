@@ -8,12 +8,12 @@ export const engagement = {
 
   bride: {
     first: "Safnaz",
-    full: "", // e.g. "Safnaz <surname>"; falls back to the first name
+    full: "Fathima Safnaz", // shown only on the bride card; falls back to the first name
     parents: "", // e.g. "D/O. Mr. & Mrs. ..."
   },
   groom: {
     first: "Nihal",
-    full: "",
+    full: "Mohammed Nihal",
     parents: "", // e.g. "S/O. Mr. & Mrs. ..."
   },
 
@@ -36,8 +36,9 @@ export const engagement = {
   hosts: "", // e.g. "The ... & ... families"
 
   blessing: {
-    text: "And among His signs is that He created for you mates from among yourselves, that you may find tranquility in them; and He placed between you affection and mercy.",
-    source: "Surah Ar-Rum · 30:21",
+    arabic: "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+    text: "Ya Allah, grant us from among our spouses and offspring comfort to our eyes, and make us an example for the righteous.",
+    source: "Surah Al-Furqan (25:74)",
   },
 
   // The "For any queries" page only appears when a phone number is filled in.

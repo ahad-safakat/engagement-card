@@ -106,6 +106,11 @@ export default function EngagementCard({ revealed, onReveal }) {
 
         <figure className="blessing">
           <p className="eyebrow">Blessings</p>
+          {e.blessing.arabic && (
+            <p className="blessing-arabic" lang="ar" dir="rtl">
+              {e.blessing.arabic}
+            </p>
+          )}
           <blockquote>“{e.blessing.text}”</blockquote>
           <figcaption>— {e.blessing.source}</figcaption>
         </figure>
