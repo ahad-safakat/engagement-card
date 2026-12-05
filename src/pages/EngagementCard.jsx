@@ -74,7 +74,7 @@ export default function EngagementCard({ revealed, onReveal }) {
         <a className="hero-date-teaser" href="#chapter-2">
           {revealed ? e.dateText : "The date is a secret — scratch to find out"}
         </a>
-        <p className="muted">{e.venue.name}</p>
+        <p className="hero-venue">{e.venue.name}</p>
 
         <a className="scroll-cue" href="#chapter-2" aria-label="Scroll to the next page">
           <span />
