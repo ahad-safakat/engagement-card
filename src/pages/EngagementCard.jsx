@@ -23,7 +23,7 @@ function ChapterHead({ n, total, title, kicker }) {
 
 export default function EngagementCard({ revealed, onReveal }) {
   const where = `${e.venue.name}, ${e.venue.address}`
-  const title = `Engagement · ${e.bride.first} & ${e.groom.first}`
+  const title = "Wedding Invitation"
   const mapsQuery = encodeURIComponent(e.venue.mapQuery || where)
   const directions = e.venue.mapUrl || `https://www.google.com/maps/dir/?api=1&destination=${mapsQuery}`
   const hasContact = Boolean(e.contact.phone)
