@@ -1,36 +1,36 @@
 :root {
-  /* Royal cream & light gold */
-  --paper: #fdf9f0;
-  --card: #fffdf8;
-  --ink: #4a3b26;
-  --heading: #7a5a22;
-  --ink-soft: #8a7a5e;
-  --accent: #a8802f;
-  --accent2: #ecd9a3;
-  --leaf: #dcc58a;
-  --blush: #f7eed9;
-  --petal: #f3e5bd;
-  --petal-deep: #d9b96d;
-  --metal: #d4b26a;
-  --on-accent: #3d2e14;
-  --line: rgba(212, 178, 106, 0.55);
-  --gold-foil: linear-gradient(
-    100deg,
-    #84601f 0%,
-    #a98236 24%,
-    #d8b765 40%,
-    #a37a2e 56%,
-    #b8913f 76%,
-    #84601f 100%
-  );
+  /* Watercolour peach roses, sage leaves, thin gold lines on white */
+  --paper: #ffffff;
+  --card: #fffdfc;
+  --ink: #4f4a47;
+  --heading: #4f4a47;
+  --ink-soft: #8d8580;
+  --accent: #c97b6a;
+  --accent2: #f7d9cf;
+  --metal: #dcb978;
+  --on-accent: #ffffff;
+  --line: rgba(220, 185, 120, 0.6);
+  --leaf: #a3bfa0;
+  --leaf-2: #86a888;
+  --leaf-vein: #7b9a7c;
+  --berry: #b2a3bf;
+  --rose-1: #f9d0c4;
+  --rose-2: #f5b9a9;
+  --rose-3: #f0a593;
+  --rose-4: #ea9481;
+  --rose-line: #d67a67;
+  --peach: #f6cbb7;
+  --petal: #f9d0c4;
+  --petal-deep: #f0a593;
   --radius: 14px;
 
   --f-display: "Cormorant Garamond", Georgia, serif;
-  --f-body: "EB Garamond", Georgia, serif;
+  --f-script: "Great Vibes", cursive;
+  --f-body: "Montserrat", "Segoe UI", sans-serif;
   --f-invoke: "Amiri", serif;
 
   color: var(--ink);
-  font: 18px/1.6 var(--f-body);
+  font: 15.5px/1.75 var(--f-body);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -45,9 +45,8 @@ html {
 body {
   margin: 0;
   background:
-    radial-gradient(circle at 20% 10%, rgba(201, 162, 74, 0.18), transparent 50%),
-    radial-gradient(circle at 80% 90%, rgba(255, 255, 255, 0.9), transparent 55%),
-    #f3ead6;
+    radial-gradient(circle at 15% 10%, rgba(255, 255, 255, 0.35), transparent 45%),
+    #f3c4ad;
   min-height: 100svh;
 }
 
@@ -92,9 +91,9 @@ p {
   max-width: 30rem;
   margin: 0 auto;
   background:
-    repeating-linear-gradient(0deg, rgba(168, 128, 47, 0.018) 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(0deg, rgba(200, 150, 130, 0.012) 0 2px, transparent 2px 4px),
     var(--paper);
-  box-shadow: 0 30px 80px -30px rgba(122, 90, 34, 0.35);
+  box-shadow: 0 30px 80px -30px rgba(160, 96, 76, 0.35);
   overflow: hidden;
 }
 
@@ -115,33 +114,6 @@ p {
 .fade-in.is-shown {
   opacity: 1;
   transform: none;
-}
-
-/* ─────────── Royal gold-foil text ─────────── */
-
-.event-name,
-.names,
-.chapter-head h2,
-.opening-title,
-.scratch-date-main,
-.venue-name {
-  background: var(--gold-foil);
-  background-size: 220% 100%;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  -webkit-text-fill-color: transparent;
-  animation: foil-shimmer 7s ease-in-out infinite alternate;
-  filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.6));
-}
-
-.names .amp {
-  -webkit-text-fill-color: var(--metal);
-}
-
-@keyframes foil-shimmer {
-  from { background-position: 0% 0; }
-  to { background-position: 100% 0; }
 }
 
 /* ─────────── Ornaments ─────────── */
@@ -173,17 +145,7 @@ p {
   height: 0.8rem;
 }
 
-.corner {
-  position: absolute;
-  width: 3.2rem;
-  height: 3.2rem;
-  pointer-events: none;
-}
 
-.corner.tl { top: 0.9rem; left: 0.9rem; }
-.corner.tr { top: 0.9rem; right: 0.9rem; transform: scaleX(-1); }
-.corner.bl { bottom: 0.9rem; left: 0.9rem; transform: scaleY(-1); }
-.corner.br { bottom: 0.9rem; right: 0.9rem; transform: scale(-1, -1); }
 
 /* ─────────── Hero ─────────── */
 
@@ -202,20 +164,7 @@ p {
     var(--paper);
 }
 
-.hero .frame {
-  position: absolute;
-  inset: 1.4rem;
-  border: 1px solid var(--line);
-  pointer-events: none;
-}
 
-.hero .frame::after {
-  content: "";
-  position: absolute;
-  inset: 5px;
-  border: 1px solid var(--line);
-  opacity: 0.55;
-}
 
 .chapter-num.plain {
   font-size: 0.72rem;
@@ -353,7 +302,7 @@ p {
   background: rgba(255, 253, 246, 0.85);
   box-shadow:
     inset 0 0 0 1px var(--line),
-    0 10px 30px -18px rgba(122, 90, 34, 0.4);
+    0 10px 30px -18px rgba(160, 96, 76, 0.4);
 }
 
 .scratch-content {
@@ -747,22 +696,21 @@ p {
 }
 
 .btn:hover {
-  background: rgba(212, 178, 106, 0.12);
+  background: rgba(201, 123, 106, 0.08);
 }
 
 .btn-solid {
-  background: var(--gold-foil);
-  background-size: 200% 100%;
+  background: var(--accent);
   color: var(--on-accent);
-  border-color: #c9a24a;
+  border-color: var(--accent);
   font-weight: 600;
   width: 100%;
-  box-shadow: 0 8px 18px -10px rgba(122, 90, 34, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  box-shadow: 0 8px 18px -10px rgba(160, 96, 76, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.5);
   transition: background-position 0.6s ease;
 }
 
 .btn-solid:hover {
-  background-position: 100% 0;
+  background: #b96a59;
 }
 
 .btn-row {
@@ -814,7 +762,7 @@ p {
   width: 50%;
   background:
     repeating-linear-gradient(90deg, rgba(201, 162, 74, 0.04) 0 2px, transparent 2px 5px),
-    linear-gradient(180deg, #fffcf4, #f4e9cf);
+    linear-gradient(180deg, #ffffff, #fdf3ee);
   transition: transform 1.5s cubic-bezier(0.65, 0, 0.25, 1);
   backface-visibility: hidden;
 }
@@ -822,13 +770,13 @@ p {
 .door-left {
   left: 0;
   transform-origin: left center;
-  box-shadow: inset -10px 0 18px -12px rgba(122, 90, 34, 0.35);
+  box-shadow: inset -10px 0 18px -12px rgba(160, 96, 76, 0.35);
 }
 
 .door-right {
   right: 0;
   transform-origin: right center;
-  box-shadow: inset 10px 0 18px -12px rgba(122, 90, 34, 0.35);
+  box-shadow: inset 10px 0 18px -12px rgba(160, 96, 76, 0.35);
 }
 
 .door-frame {
@@ -902,7 +850,7 @@ p {
   border: 0;
   background: none;
   cursor: pointer;
-  filter: drop-shadow(0 8px 12px rgba(122, 90, 34, 0.4));
+  filter: drop-shadow(0 8px 12px rgba(160, 96, 76, 0.4));
   animation:
     rise 1s 0.6s both,
     breathe 3s 1.6s ease-in-out infinite;
@@ -1005,4 +953,338 @@ p {
   html {
     scroll-behavior: auto;
   }
+}
+
+/* ═══════════ Watercolour rose theme ═══════════ */
+
+/* Script for names and titles, clean uppercase sans for details */
+.event-name,
+.names,
+.chapter-head h2,
+.opening-title,
+.person-name,
+.closing-script {
+  font-family: var(--f-script);
+  font-style: normal;
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--heading);
+}
+
+.event-name {
+  font-size: clamp(3rem, 15vw, 4.2rem);
+  line-height: 1;
+}
+
+.names {
+  font-size: clamp(3rem, 14vw, 4rem);
+  line-height: 1.1;
+  gap: 0 0.5rem;
+}
+
+.names .amp {
+  color: var(--accent);
+  font-size: 0.7em;
+}
+
+.names.small {
+  font-size: 2.6rem;
+}
+
+.chapter-head h2 {
+  font-size: 3rem;
+  line-height: 1.15;
+}
+
+.opening-title {
+  font-size: 3.2rem;
+  color: var(--heading);
+}
+
+.person-name {
+  font-size: 2.3rem;
+  line-height: 1.2;
+}
+
+.person-name.small {
+  font-size: 1.9rem;
+}
+
+.closing-script {
+  font-size: 1.8rem;
+  color: var(--ink-soft);
+}
+
+.scratch-date-main,
+.venue-name,
+.hero-date {
+  font-family: var(--f-body);
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--heading);
+}
+
+.scratch-date-main {
+  font-size: clamp(1rem, 4.6vw, 1.2rem);
+  line-height: 1.5;
+}
+
+.venue-name {
+  font-size: 1.05rem;
+  margin-bottom: 0.3rem;
+}
+
+.countdown-num {
+  font-family: var(--f-body);
+  font-weight: 300;
+  font-size: 1.8rem;
+  color: var(--heading);
+}
+
+.small-caps,
+.eyebrow,
+.chapter-num,
+.chapter-num.plain,
+.opening-eyebrow,
+.countdown-label {
+  font-family: var(--f-body);
+  font-variant: normal;
+  text-transform: uppercase;
+}
+
+.opening-eyebrow {
+  color: var(--ink-soft);
+}
+
+.hero-date-teaser,
+.scratch-caption,
+.opening-hint,
+.blessing blockquote,
+.countdown-done {
+  font-family: var(--f-display);
+  font-style: italic;
+}
+
+.hero-date-teaser {
+  color: var(--accent);
+  border-bottom-color: var(--rose-3);
+}
+
+.lede {
+  font-size: 0.98rem;
+}
+
+.invocation,
+.blessing-arabic {
+  color: var(--ink);
+}
+
+.chapter-head .chapter-num span {
+  color: var(--accent);
+}
+
+.btn {
+  font-family: var(--f-body);
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  border-color: var(--accent);
+}
+
+.person,
+.countdown-cell {
+  border-color: rgba(220, 185, 120, 0.55);
+}
+
+/* Hero: geometric gold frame, rose corners, watercolour washes */
+.hero {
+  background: #fff;
+  overflow: hidden;
+}
+
+.hero > :not(.wash):not(.geo-frame):not(.hero-roses):not(.scroll-cue) {
+  position: relative;
+  z-index: 2;
+}
+
+.geo-frame {
+  position: absolute;
+  inset: 3.2rem 1.4rem 3.4rem;
+  width: calc(100% - 2.8rem);
+  height: calc(100% - 6.6rem);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.wash {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at center, rgba(246, 203, 183, 0.75), rgba(246, 203, 183, 0) 70%);
+  filter: blur(6px);
+  border-radius: 42% 58% 61% 39% / 45% 40% 60% 55%;
+}
+
+.wash-tl {
+  top: -4rem;
+  left: -5rem;
+  width: 16rem;
+  height: 13rem;
+}
+
+.wash-br {
+  bottom: -3rem;
+  right: -5rem;
+  width: 18rem;
+  height: 14rem;
+  border-radius: 58% 42% 39% 61% / 40% 55% 45% 60%;
+}
+
+.rose-cluster {
+  pointer-events: none;
+}
+
+.hero-roses {
+  position: absolute;
+  z-index: 3;
+  width: 13rem;
+  height: auto;
+  animation: sway 9s ease-in-out infinite;
+}
+
+.hr-tr {
+  top: 0.2rem;
+  right: -3.6rem;
+  transform-origin: 70% 40%;
+}
+
+.hr-bl {
+  bottom: 0.4rem;
+  left: -3.6rem;
+  rotate: 180deg;
+  transform-origin: 70% 40%;
+  animation-delay: -4.5s;
+}
+
+/* Opening doors: white with roses */
+.door {
+  overflow: hidden;
+}
+
+.door-roses {
+  position: absolute;
+  width: 12rem;
+  height: auto;
+}
+
+.dr-tl {
+  top: -1.5rem;
+  left: -3.5rem;
+  rotate: 200deg;
+}
+
+.dr-br {
+  bottom: -1.5rem;
+  right: -3.5rem;
+  rotate: 20deg;
+}
+
+.door-frame {
+  border-color: var(--line);
+}
+
+/* Pages 3 & 4 rose corners */
+.corner-bloom,
+.flowers .rose-cluster {
+  position: absolute;
+  width: 9rem;
+  height: auto;
+  opacity: 0.95;
+  animation: sway 8s ease-in-out infinite;
+}
+
+.flowers .cb-tr {
+  top: -3.4rem;
+  right: -3.4rem;
+  transform-origin: 70% 40%;
+}
+
+.flowers .cb-bl {
+  bottom: -1.6rem;
+  left: -2.6rem;
+  rotate: 180deg;
+  transform-origin: 70% 40%;
+  animation-delay: -4s;
+}
+
+.closing {
+  background: #fff;
+}
+
+@media (min-width: 40rem) {
+  .card {
+    border-radius: 4px;
+  }
+}
+
+/* Fine-tuning */
+.event-name,
+.names,
+.chapter-head h2,
+.opening-title,
+.person-name,
+.closing-script {
+  word-spacing: 0.18em;
+}
+
+.hero-names {
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  line-height: 1;
+}
+
+.hero-names .amp {
+  font-size: 0.55em;
+  margin: 0.1em 0 0.05em;
+}
+
+.names.small .amp {
+  margin: 0 0.15em;
+}
+
+.scratch-date-main {
+  font-size: clamp(0.88rem, 4vw, 1.05rem);
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
+.hero-roses {
+  width: 15rem;
+}
+
+.hr-tr {
+  right: -4.4rem;
+}
+
+.hr-bl {
+  left: -4.4rem;
+}
+
+.flowers .rose-cluster {
+  width: 10.5rem;
+}
+
+.door-roses {
+  width: 14rem;
+}
+
+.hero-roses {
+  z-index: 1;
+}
+
+.hr-bl {
+  bottom: -2.4rem;
 }

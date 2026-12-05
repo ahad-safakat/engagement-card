@@ -2,7 +2,8 @@ import { engagement as e } from "../data/engagement.js"
 import Countdown from "../components/Countdown.jsx"
 import FadeIn from "../components/FadeIn.jsx"
 import Flowers from "../components/Flowers.jsx"
-import { Corner, Divider, Rings, Sprig } from "../components/Ornaments.jsx"
+import { Divider, Rings, Sprig } from "../components/Ornaments.jsx"
+import { GeoFrame, RoseCluster } from "../components/Watercolor.jsx"
 import ScratchReveal from "../components/ScratchReveal.jsx"
 
 function ChapterHead({ n, total, title, kicker }) {
@@ -46,11 +47,11 @@ export default function EngagementCard({ revealed, onReveal }) {
     <article className="card">
       {/* ───────── Chapter I · Welcome ───────── */}
       <section className="hero" id="chapter-1">
-        <span className="frame" aria-hidden="true" />
-        <Corner className="tl" />
-        <Corner className="tr" />
-        <Corner className="bl" />
-        <Corner className="br" />
+        <span className="wash wash-tl" aria-hidden="true" />
+        <span className="wash wash-br" aria-hidden="true" />
+        <GeoFrame className="hero-geo" />
+        <RoseCluster className="hero-roses hr-tr" />
+        <RoseCluster className="hero-roses hr-bl" />
 
         <p className="chapter-num plain">Chapter I · Welcome</p>
         {e.invocation && (

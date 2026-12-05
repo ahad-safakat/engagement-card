@@ -43,29 +43,6 @@ export function Divider() {
   )
 }
 
-export function Corner({ className = "" }) {
-  return (
-    <svg className={`corner ${className}`} viewBox="0 0 60 60" aria-hidden="true">
-      <path
-        d="M2 58 V14 Q2 2 14 2 H58"
-        fill="none"
-        stroke="var(--metal)"
-        strokeWidth="1"
-      />
-      <path
-        d="M8 58 V18 Q8 8 18 8 H58"
-        fill="none"
-        stroke="var(--metal)"
-        strokeWidth="0.5"
-        opacity="0.6"
-      />
-      <path d="M14 14 q6 -10 14 -4 q-8 2 -14 4 z" fill="var(--leaf)" opacity="0.6" />
-      <path d="M14 14 q-10 6 -4 14 q2 -8 4 -14 z" fill="var(--leaf)" opacity="0.45" />
-      <circle cx="14" cy="14" r="2" fill="var(--metal)" />
-    </svg>
-  )
-}
-
 export function Rings({ className = "" }) {
   return (
     <svg className={className} viewBox="0 0 48 36" aria-hidden="true">

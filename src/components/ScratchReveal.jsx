@@ -50,15 +50,15 @@ export default function ScratchReveal({
       ctx.globalCompositeOperation = "source-over"
 
       const g = ctx.createLinearGradient(0, 0, width, height)
-      g.addColorStop(0, "#c2a050")
-      g.addColorStop(0.28, "#f6e6b4")
-      g.addColorStop(0.5, "#c9a24a")
-      g.addColorStop(0.74, "#efdba2")
-      g.addColorStop(1, "#a5822f")
+      g.addColorStop(0, "#e3b19f")
+      g.addColorStop(0.28, "#fbe9e1")
+      g.addColorStop(0.5, "#d9a08c")
+      g.addColorStop(0.74, "#f5d6ca")
+      g.addColorStop(1, "#c98b78")
       ctx.fillStyle = g
       ctx.fillRect(0, 0, width, height)
 
-      ctx.strokeStyle = "rgba(255, 249, 225, 0.25)"
+      ctx.strokeStyle = "rgba(255, 255, 255, 0.3)"
       ctx.lineWidth = 1
       for (let x = -height; x < width + height; x += 14) {
         ctx.beginPath()
@@ -73,16 +73,16 @@ export default function ScratchReveal({
         ctx.fillRect(Math.random() * width, Math.random() * height, 1.2, 1.2)
       }
 
-      ctx.strokeStyle = "rgba(90, 66, 16, 0.45)"
+      ctx.strokeStyle = "rgba(150, 90, 70, 0.4)"
       ctx.strokeRect(8.5, 8.5, width - 17, height - 17)
 
       const size = Math.max(16, Math.min(24, width / 13))
-      ctx.fillStyle = "rgba(74, 52, 14, 0.85)"
+      ctx.fillStyle = "rgba(80, 72, 70, 0.88)"
       ctx.textAlign = "center"
       ctx.textBaseline = "middle"
-      ctx.font = `italic 500 ${size}px "Cormorant Garamond", Georgia, serif`
+      ctx.font = `${size * 1.35}px "Great Vibes", cursive`
       ctx.fillText(prompt, width / 2, height / 2 - size * 0.55)
-      ctx.font = `500 ${size * 0.6}px "EB Garamond", Georgia, serif`
+      ctx.font = `500 ${size * 0.5}px "Montserrat", sans-serif`
       ctx.fillText("✦  SCRATCH TO REVEAL  ✦", width / 2, height / 2 + size * 0.75)
     }
 
@@ -184,8 +184,8 @@ export default function ScratchReveal({
 
       {!touched && !revealed && (
         <svg className="scratch-finger" viewBox="0 0 24 24" aria-hidden="true">
-          <circle cx="12" cy="12" r="9" fill="rgba(255,249,225,0.6)" />
-          <circle cx="12" cy="12" r="4" fill="rgba(122,90,34,0.75)" />
+          <circle cx="12" cy="12" r="9" fill="rgba(255,255,255,0.7)" />
+          <circle cx="12" cy="12" r="4" fill="rgba(150,90,70,0.75)" />
         </svg>
       )}
 
