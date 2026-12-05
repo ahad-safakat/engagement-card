@@ -8,7 +8,7 @@ export const engagement = {
 
   bride: {
     first: "Safnaz",
-    full: "Fathima Safnaz", // shown only on the bride card; falls back to the first name
+    full: "Fatima Safnaz", // shown only on the bride card; falls back to the first name
     parents: "", // e.g. "D/O. Mr. & Mrs. ..."
   },
   groom: {
