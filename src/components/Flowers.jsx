@@ -7,8 +7,8 @@ function Blossom({ size = 24, x = 0, y = 0, rotate = 0, tone = "var(--petal)" })
       {[0, 72, 144, 216, 288].map((a) => (
         <ellipse key={a} cx="0" cy="-5.6" rx="4.2" ry="6" fill={tone} transform={`rotate(${a})`} />
       ))}
-      <circle r="2.6" fill="#fff" />
-      <circle r="1.3" fill="var(--metal)" />
+      <circle r="2.6" fill="#fffdf6" />
+      <circle r="1.3" fill="var(--emerald)" />
     </g>
   )
 }

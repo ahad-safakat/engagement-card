@@ -50,15 +50,15 @@ export default function ScratchReveal({
       ctx.globalCompositeOperation = "source-over"
 
       const g = ctx.createLinearGradient(0, 0, width, height)
-      g.addColorStop(0, "#f3b9c8")
-      g.addColorStop(0.28, "#fff1f5")
-      g.addColorStop(0.5, "#eba5b8")
-      g.addColorStop(0.74, "#fde3ea")
-      g.addColorStop(1, "#e292a8")
+      g.addColorStop(0, "#c2a050")
+      g.addColorStop(0.28, "#f6e6b4")
+      g.addColorStop(0.5, "#c9a24a")
+      g.addColorStop(0.74, "#efdba2")
+      g.addColorStop(1, "#a5822f")
       ctx.fillStyle = g
       ctx.fillRect(0, 0, width, height)
 
-      ctx.strokeStyle = "rgba(255, 255, 255, 0.35)"
+      ctx.strokeStyle = "rgba(255, 249, 225, 0.25)"
       ctx.lineWidth = 1
       for (let x = -height; x < width + height; x += 14) {
         ctx.beginPath()
@@ -73,11 +73,11 @@ export default function ScratchReveal({
         ctx.fillRect(Math.random() * width, Math.random() * height, 1.2, 1.2)
       }
 
-      ctx.strokeStyle = "rgba(160, 70, 100, 0.4)"
+      ctx.strokeStyle = "rgba(90, 66, 16, 0.45)"
       ctx.strokeRect(8.5, 8.5, width - 17, height - 17)
 
       const size = Math.max(16, Math.min(24, width / 13))
-      ctx.fillStyle = "rgba(120, 45, 72, 0.82)"
+      ctx.fillStyle = "rgba(15, 61, 52, 0.85)"
       ctx.textAlign = "center"
       ctx.textBaseline = "middle"
       ctx.font = `italic 500 ${size}px "Cormorant Garamond", Georgia, serif`
@@ -184,8 +184,8 @@ export default function ScratchReveal({
 
       {!touched && !revealed && (
         <svg className="scratch-finger" viewBox="0 0 24 24" aria-hidden="true">
-          <circle cx="12" cy="12" r="9" fill="rgba(255,255,255,0.7)" />
-          <circle cx="12" cy="12" r="4" fill="rgba(160,70,100,0.75)" />
+          <circle cx="12" cy="12" r="9" fill="rgba(255,249,225,0.6)" />
+          <circle cx="12" cy="12" r="4" fill="rgba(15,61,52,0.75)" />
         </svg>
       )}
 
