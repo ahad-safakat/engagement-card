@@ -1,7 +1,10 @@
 import { useEffect, useRef, useState } from "react"
 
-const BRUSH = 34
-const REVEAL_AT = 0.5
+// Brush is a share of the card height, so one swipe clears a wide band.
+const BRUSH_RATIO = 0.5
+const BRUSH_MIN = 60
+// Once this share of the foil is scratched, the rest clears by itself.
+const REVEAL_AT = 0.3
 
 // Gold foil layer drawn on a canvas over its children. Scratching erases the
 // foil; once about half of it is gone, the whole layer fades away.
@@ -100,7 +103,11 @@ export default function ScratchReveal({
     ctx.globalCompositeOperation = "destination-out"
     ctx.lineCap = "round"
     ctx.lineJoin = "round"
-    ctx.lineWidth = BRUSH
+    const h = canvasRef.current.getBoundingClientRect().height
+    ctx.lineWidth = Math.max(BRUSH_MIN, h * BRUSH_RATIO)
+    // Feathered edge so the scratch looks soft rather than cut out.
+    ctx.shadowColor = "rgba(0, 0, 0, 1)"
+    ctx.shadowBlur = 14
     ctx.beginPath()
     ctx.moveTo(from.x, from.y)
     ctx.lineTo(to.x + 0.01, to.y)
@@ -140,7 +147,7 @@ export default function ScratchReveal({
     scratch(last.current, p)
     last.current = p
     strokes.current++
-    if (strokes.current % 8 === 0) check()
+    if (strokes.current % 4 === 0) check()
   }
 
   const onPointerUp = () => {
