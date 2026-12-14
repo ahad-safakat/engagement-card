@@ -24,8 +24,8 @@ export default function Opening({ onOpened }) {
       </div>
 
       <div className="opening-center">
-        <p className="opening-eyebrow">You are cordially invited</p>
-        <p className="opening-title">An Engagement</p>
+        <p className="opening-eyebrow">You're cordially invited to</p>
+        <p className="opening-title">Our Engagement</p>
         <button type="button" className="seal" onClick={open} aria-label="Open the invitation">
           <svg className="seal-wax" viewBox="0 0 100 100" aria-hidden="true">
             <defs>

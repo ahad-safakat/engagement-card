@@ -72,7 +72,7 @@ export default function EngagementCard({ revealed, onReveal }) {
 
         <Sprig className="hero-sprig" flip />
         <a className="hero-date-teaser" href="#chapter-2">
-          {revealed ? e.dateText : "The date is a secret — scratch to find out"}
+          {revealed ? e.dateText : "A little surprise awaits — scratch to reveal our special date"}
         </a>
         <p className="hero-venue">{e.venue.name}</p>
 
@@ -87,14 +87,14 @@ export default function EngagementCard({ revealed, onReveal }) {
 
         <ScratchReveal revealed={revealed} onReveal={onReveal}>
           <div className="scratch-date">
-            <p className="eyebrow">We're getting engaged on</p>
+            <p className="eyebrow">The celebration begins on</p>
             <p className="scratch-date-main">{e.dateText}</p>
             {e.timeText && <p className="scratch-date-time">{e.timeText}</p>}
           </div>
         </ScratchReveal>
         <p className={`scratch-caption${revealed ? " is-done" : ""}`} aria-live="polite">
           {revealed
-            ? "Mark your calendar — we can't wait to celebrate with you!"
+            ? "Save the date — we can't wait to celebrate this special day with you"
             : "Scratch the card to reveal the date"}
         </p>
 

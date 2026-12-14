@@ -32,7 +32,7 @@ export const engagement = {
   },
 
   invitation:
-    "With joy in our hearts and gratitude to the Almighty, we request the pleasure of your company as our families come together to celebrate the engagement of our beloved children.",
+    "With hearts filled with joy and gratitude to the Almighty, we cordially invite you to join our families in celebrating the engagement of our beloved children.",
   hosts: "", // e.g. "The ... & ... families"
 
   blessing: {
